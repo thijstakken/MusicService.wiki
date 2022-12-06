@@ -72,6 +72,14 @@ playlists.txt met JSON doen? Een manier waarop je ook een titel of bescrijving a
 Om het voor elkaar te krijgen dat ik enviroment variabelen van het OS oppak en in Python code als variabele kan gebruiken. Hiervoor heb ik dit gevolgd: https://able.bio/rhett/how-to-set-and-get-environment-variables-in-python--274rgt5#:~:text=To%20set%20and%20get%20environment%20variables%20in%20Python%20you%20can,Get%20environment%20variables%20USER%20%3D%20os.
 
  
+To get ffmpeg on the image, I installed it on the image directly:
+[ffmpeg for linux](https://www.tecmint.com/install-ffmpeg-in-linux/)
+[ffmpeg source](https://launchpad.net/ubuntu/+source/ffmpeg)
+
+
+Docker build and push task for DevOps pipeline:
+[DevOps pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/build/docker?view=azure-devops)
+
 
 
 
