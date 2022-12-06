@@ -41,8 +41,8 @@ Eerst had ik URL lijsten ingebouwd in het script. Als ik daarnaar terug wil zag 
 Momenteel haalt hij namelijk de lijsten op uit een los .txt bestand.
 #with youtube_dl.YoutubeDL(ydl_opts) as ydl:
 #    ydl.download([
-#        'https://www.youtube.com/playlist?list=PL3DmeHFMwRXKHcOxKxk6k4K1WpM-82irw', # Dubstep
-#        #'https://www.youtube.com/playlist?list=PL3DmeHFMwRXK1fLTF0HqjbFqDfCFNOCIe', # Funky, Groove, Jackin House
+#        'https://www.youtube.com/playlist?list=xxxxxxx', # genre name
+#        #'https://www.youtube.com/playlist?list=xxxxxxxxxxx', # genre name
 #    ])
 
 
@@ -63,7 +63,7 @@ Dit zijn alle opties die ik in het batch script gebruiken, deze allemaal in de P
 # --output "%cd%\Music\Dubstep\%%(title)s-%%(id)s.%%(ext)s" 
 # -f bestaudio[asr=44100] 
 # --extract-audio 
-# --audio-format mp3 https://www.youtube.com/playlist?list=PL3DmeHFMwRXKHcOxKxk6k4K1WpM-82irw
+# --audio-format mp3 https://www.youtube.com/playlist?list=xxxxxxxxxxxxxxxx
 
 
 playlists.txt met JSON doen? Een manier waarop je ook een titel of bescrijving aan de link kan toevoegen zodat je makkelijk ziet welke het is
