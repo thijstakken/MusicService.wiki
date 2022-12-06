@@ -81,5 +81,10 @@ Docker build and push task for DevOps pipeline:
 [DevOps pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/build/docker?view=azure-devops)
 
 
+Marketing tool
+To find the best time to make a post on a certain subreddit:
+https://www.delayforreddit.com/analysis/
 
+General open source marketing tips:
+https://opensource.guide/finding-users/
 
