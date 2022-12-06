@@ -4,3 +4,9 @@ References:
 
 This application has been built with YouTube-DL, check out the documentation here:
 [youtube-dl docs](https://github.com/ytdl-org/youtube-dl/blob/master/README.md)
+
+The most handy part of the documentation:
+[developer instructions on youtube-dl](https://github.com/ytdl-org/youtube-dl/blob/master/README.md#developer-instructions)
+
+Embedding youtube-dl docs:
+[embedding youtube-dl](https://github.com/ytdl-org/youtube-dl/blob/master/README.md#embedding-youtube-dl)
