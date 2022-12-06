@@ -10,3 +10,6 @@ The most handy part of the documentation:
 
 Embedding youtube-dl docs:
 [embedding youtube-dl](https://github.com/ytdl-org/youtube-dl/blob/master/README.md#embedding-youtube-dl)
+
+All available command line options:
+[parameters and options](https://github.com/ytdl-org/youtube-dl/blob/master/youtube_dl/YoutubeDL.py#L128-L278)
