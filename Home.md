@@ -88,3 +88,9 @@ https://www.delayforreddit.com/analysis/
 General open source marketing tips:
 https://opensource.guide/finding-users/
 
+
+Similar projects to this one:
+https://github.com/jely2002/youtube-dl-gui (good, maybe merge for more functions? Gui for this project and automation for the other?)
+https://github.com/e-alfred/ocdownloader (plugin for nextcloud)
+https://github.com/MrS0m30n3/youtube-dl-gui (old, not being maintained)
+https://github.com/tubearchivist/tubearchivist (interesting)
