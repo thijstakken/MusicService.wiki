@@ -88,6 +88,8 @@ https://www.delayforreddit.com/analysis/
 General open source marketing tips:
 https://opensource.guide/finding-users/
 
+How to write a good readme file:
+https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/
 
 Similar projects to this one:
 https://github.com/jely2002/youtube-dl-gui (good, maybe merge for more functions? Gui for this project and automation for the other?)
