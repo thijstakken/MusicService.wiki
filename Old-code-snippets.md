@@ -1,5 +1,5 @@
 Dit uit code gehaald maar misschien handig voor later:
-# print "Here is your link to the file: " + link_info.get_link()
+print "Here is your link to the file: " + link_info.get_link()
 
 
 Niet langer hardcoded directory structuur aanmaken. Hiervoor deze code weggehaald, maar misschien handig voor later nog.
