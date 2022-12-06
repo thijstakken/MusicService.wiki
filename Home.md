@@ -13,3 +13,6 @@ Embedding youtube-dl docs:
 
 All available command line options:
 [parameters and options](https://github.com/ytdl-org/youtube-dl/blob/master/youtube_dl/YoutubeDL.py#L128-L278)
+
+This is the PyPi package which is being imported:
+[PyPi youtube_dl](https://pypi.org/project/youtube_dl/)
