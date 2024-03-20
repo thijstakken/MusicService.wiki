@@ -59,3 +59,8 @@ This is way I've left out the explicit bitrate from the YT-DLP settings, this wa
 Upscaling does not make a hearable difference, and could, because of the extra conversion, even make the quality slightly worse.
 
 [Why upscaling is pointless](https://appuals.com/why-converting-youtube-to-320kbps-mp3-is-a-waste-of-time/#:~:text=For%20starters%2C%20Youtube%20does%20not,bitrate%20of%20around%20126%20kbps)
+
+### thumbnails
+Adding thumbnail to the MP3 files:
+[StackOverflow how to](https://stackoverflow.com/questions/38646886/embedding-thumbnail-to-mp3-with-youtube-dl-raise-exception)
+After testing, I found that this adds on average about 0.1MB to each MP3 file.
