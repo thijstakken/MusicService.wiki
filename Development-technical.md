@@ -64,3 +64,13 @@ Upscaling does not make a hearable difference, and could, because of the extra c
 Adding thumbnail to the MP3 files:
 [StackOverflow how to](https://stackoverflow.com/questions/38646886/embedding-thumbnail-to-mp3-with-youtube-dl-raise-exception)
 After testing, I found that this adds on average about 0.1MB to each MP3 file.
+
+
+### audio quality
+
+'format': 'bestaudio[asr<=44100]/best[asr<=44100]', de prio is links, de beste audio indien beschikbaar en anders de één na hoogste gaat ie downloaden op max 44100 hertz
+De ASR is belangrijk voor de sample rate, deze mag niet boven de 44100 komen, want dan laden ze niet meer lekker in op de Pioneer CDJ'sample
+
+De 'preferredquality': '192' staat uitgecomment. Omdat het niet relevant is om een bitrate te forceren. Door dat los te laten gebruikt het de sample rate van de orignele audio.
+Daardoor blijft er meer kwaliteit overe omdat het weer een extra vrij nuttelose conversie scheelt. Het neemt nu gewoon de sample rate van de originele audio over.
+https://www.h3xed.com/web-and-internet/youtube-audio-quality-bitrate-240p-360p-480p-720p-1080p
