@@ -5,7 +5,9 @@ Tech stack:
 2. Web framework: [Flask](https://flask.palletsprojects.com/en/3.0.x/)
 3. Database: [Flask-SQLAlchemy](https://flask-sqlalchemy.palletsprojects.com/en/3.1.x/)
 4. [Docker](https://www.docker.com/)
-5. [youtube-dl](https://youtube-dl.org/)
+5. [youtube-dlp](https://github.com/yt-dlp/yt-dlp) [documentation](https://github.com/yt-dlp/yt-dlp/blob/master/README.md)
+The most handy part of the documentation:
+[developer instructions on youtube-dlp](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#embedding-yt-dlp)
 6. [WebDAV](http://www.webdav.org/)
 7. Using this for frontend [Bootstrap v5.3](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
 8. For the icons, using [Bootstrap Icons 1.11.2](https://icons.getbootstrap.com/#install)
