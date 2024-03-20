@@ -5,13 +5,8 @@ Tech stack:
 2. Web framework: [Flask](https://flask.palletsprojects.com/en/3.0.x/)
 3. Database: [Flask-SQLAlchemy](https://flask-sqlalchemy.palletsprojects.com/en/3.1.x/)
 4. [Docker](https://www.docker.com/)
-## Youtube-DLP
-5. [youtube-dlp](https://github.com/yt-dlp/yt-dlp) [documentation](https://github.com/yt-dlp/yt-dlp/blob/master/README.md)
-The most handy part of the documentation:
-[developer instructions on youtube-dlp](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#embedding-yt-dlp)
 
-All available command line options (yt-dl original):
-[parameters and options](https://github.com/ytdl-org/youtube-dl/blob/master/youtube_dl/YoutubeDL.py#L128-L278)
+5. [Youtube-DLP](#youtube-dlp)
 
 6. [WebDAV](http://www.webdav.org/)
 7. Using this for frontend [Bootstrap v5.3](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
@@ -48,3 +43,12 @@ musicservice:dev
 - Delete the container with: `docker rm musicservice`
 - Delete the config volume with: `docker volume rm config`
 - Delete the musiccache volume with: `docker volume rm musiccache`
+
+
+## Youtube-DLP
+[youtube-dlp](https://github.com/yt-dlp/yt-dlp) [documentation](https://github.com/yt-dlp/yt-dlp/blob/master/README.md)
+The most handy part of the documentation:
+[developer instructions on youtube-dlp](https://github.com/yt-dlp/yt-dlp/blob/master/README.md#embedding-yt-dlp)
+
+All available command line options (yt-dl original):
+[parameters and options](https://github.com/ytdl-org/youtube-dl/blob/master/youtube_dl/YoutubeDL.py#L128-L278)
