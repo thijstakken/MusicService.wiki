@@ -93,3 +93,6 @@ To get ffmpeg on the image, I installed it on the image directly:
 [ffmpeg for linux](https://www.tecmint.com/install-ffmpeg-in-linux/)
 [ffmpeg source](https://launchpad.net/ubuntu/+source/ffmpeg)
 
+
+Docker build and push task for DevOps pipeline:
+[DevOps pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/build/docker?view=azure-devops)
