@@ -15,4 +15,18 @@ Weggehaald, later kijken naar de content types:
 #path = root+'/'+filename
 #print('to ' + fullurl + '\n' + path)
 #openBin = {'file':(filename,open(path,'rb').read())}
-#headers = {'Content-type': 'text/plain', 'Slug': filename}
+#headers = {'Content-type': 'text/plain', 'Slug': filename}\
+
+
+
+Dit zijn alle opties die ik in het batch script gebruiken, deze allemaal in de Python code ook als opties inzetten:
+#youtube-dl 
+# --no-cache-dir 
+# --no-check-certificate 
+# --download-archive downloaded.txt 
+# --no-post-overwrites 
+# -ciwx 
+# --output "%cd%\Music\Dubstep\%%(title)s-%%(id)s.%%(ext)s" 
+# -f bestaudio[asr=44100] 
+# --extract-audio 
+# --audio-format mp3 https://www.youtube.com/playlist?list=xxxxxxxxxxxxxxxx
