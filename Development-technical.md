@@ -52,3 +52,10 @@ The most handy part of the documentation:
 
 All available command line options (yt-dl original):
 [parameters and options](https://github.com/ytdl-org/youtube-dl/blob/master/youtube_dl/YoutubeDL.py#L128-L278)
+
+### bitrate
+YouTube does not currently have support for higher then 192kbps bitrate audio.
+This is way I've left out the explicit bitrate from the YT-DLP settings, this way, no conversion is being made to a higher pointless bitrate. It will just download the highest, original quality without making an extra conversion.
+Upscaling does not make a hearable difference, and could, because of the extra conversion, even make the quality slightly worse.
+
+[Why upscaling is pointless](https://appuals.com/why-converting-youtube-to-320kbps-mp3-is-a-waste-of-time/#:~:text=For%20starters%2C%20Youtube%20does%20not,bitrate%20of%20around%20126%20kbps)
