@@ -84,8 +84,9 @@ Before you can run the docker-compose or docker run command, you will first have
     
     <br>
     
-    <img src="images/ncusername.png" alt="syncShowcase" align="right" width="160px"/>
+![ncusername](https://github.com/thijstakken/MusicService/assets/23289714/769e9fc0-8364-4efd-8ab2-ce6650189965)
     
+<br>
 
     - Option 2: (account has 2FA multifactor protection)
     1. Go to the right top corner of your Nextcloud website and click the user-icon 
@@ -100,7 +101,9 @@ Before you can run the docker-compose or docker run command, you will first have
     <br>
     <br>
 
-    <img src="images/securityNavigation.png" alt="syncShowcase" align="right" width="160px"/>
+![securityNavigation](https://github.com/thijstakken/MusicService/assets/23289714/4971a33c-6075-4581-bf15-0c6bc7258024)
+
+<br>
 
     3. In the left bar, go to "Security" 
 
@@ -115,14 +118,16 @@ Before you can run the docker-compose or docker run command, you will first have
 
     4. Scroll down to the bottom where you will find `Devices & sessions`
 
-    <img src="images/generateAppPassword.png" alt="syncShowcase" width="500px"/>
+![generateAppPassword](https://github.com/thijstakken/MusicService/assets/23289714/6870c56e-4446-4de4-8a96-73d55d08d264)
+
+
 
     5. Fill in an app name like `musicservice`
     6. Click `Create new app password`
     7. Copy the code that appears (53Xqg-...) into the PASSWORD variable
 
+![CredentialGenerated](https://github.com/thijstakken/MusicService/assets/23289714/83ac8e6a-8f34-456d-a117-8686a5d9af39)
 
-    ![Copy this app password](images/CredentialGenerated.png)
 
 <br>
 
