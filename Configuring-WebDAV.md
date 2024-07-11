@@ -1,4 +1,4 @@
-2. Configure `URL` (required):
+1. Configure `URL` (required):
 
     1. Go to your Nextcloud website
     2. Go to the "files" menu at the top
@@ -9,11 +9,9 @@
 
 <br>
 <br>
-<br>
-<br>
 
 
-3. Configure `DIRECTORY` (required): <br/>
+2. Configure `DIRECTORY` (required): <br/>
 
     - Option 1: You can leave it empty like this `-e DIRECTORY= \`, then it will save the files to the root directory off your cloud storage. (not recommended) 
     
@@ -29,7 +27,7 @@
 <br>
 
 
-4. Configure `USERNAME` (required): <br>
+3. Configure `USERNAME` (required): <br>
     1. Go to your Nextcloud webpage and and click on your user-icon in the top right
     2. Click "View profile"
     3. Copy and paste your username in the USERNAME variable
@@ -39,7 +37,7 @@
 <br>
 <br>
 
-5. Configure `PASSWORD` (required): <br/>
+4. Configure `PASSWORD` (required): <br/>
 
     - Option 1: (account without 2FA multifactor)
     1. Copy your password into the PASSWORD variable
