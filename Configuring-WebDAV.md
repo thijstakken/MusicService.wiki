@@ -3,8 +3,7 @@
     1. Go to your Nextcloud website
     2. Go to the "files" menu at the top
     3. Now in the lower left corner, select "Settings"
-    4. Copy the whole WebDAV URL you see there
-    5. And place it after the `URL=`
+    4. Copy the WebDAV URL you see there
 ![WebDAVURL](https://github.com/thijstakken/MusicService/assets/23289714/58bf9522-efc1-46be-8585-ff04b5dae44c)
 
 <br>
@@ -13,14 +12,14 @@
 
 2. Configure `DIRECTORY` (required): <br/>
 
-    - Option 1: You can leave it empty like this `-e DIRECTORY= \`, then it will save the files to the root directory off your cloud storage. (not recommended) 
+    - Option 1: You can fill in '\' but this will put everything in your root directory, so this is generally not ideal.
     
     <br>
 
-    - Option 2: Or you can specify a custom directory, like your music folder:<br>
-    1. Navigate to your music folder in Nextcloud 
+    - Option 2: You can specify a directory, like your music folder:<br>
+    1. Navigate to your music folder in Nextcloud
     2. In the URL you have to copy the path, everything between `dir=` and the `&fileid=2274`
-    3. And then copy it to the DIRECTORY variable, example: `/some/01%20my%20music`
+    3. And then copy it, example: `/some/01%20my%20music`
 ![DirectoryLocationVariantBackup](https://github.com/thijstakken/MusicService/assets/23289714/13dab60c-475b-423c-a9cc-fc9fc54621ae)
 
 <br>
